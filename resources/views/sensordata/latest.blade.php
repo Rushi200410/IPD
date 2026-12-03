@@ -48,7 +48,7 @@
         </div>
         <div class="col-md-4">
             <div class="card p-4 text-center bg-light">
-                <h5>Water Level</h5>
+                <h5>Distance Left</h5>
                 <h2 id="water_level">-- cm</h2>
             </div>
         </div>
